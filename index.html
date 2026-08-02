@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nostra</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <!-- navbar -->
+
+    <div>
+        <h1 class="bg-black text-white flex items-center justify-center p-5 text-xs md:text-sm ">Sign Up and GET 20% OFF
+            for your first Order </h1>
+    </div>
+
+    <div class=" p-3 flex items-center justify-between sticky top-0 z-22" style="background-color:rgb(216, 216, 227);">
+        <h1 class="text-2xl font-bold">nostra</h1>
+
+        <svg  id="menuicon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+            class=" md:hidden size-6" width="20" height="20">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="M3.75 5.25h16.5m-16.5 4.5h16.5m-16.5 4.5h16.5m-16.5 4.5h16.5" m />
+        </svg>
+
+        <ul class="flex gap-10 p-3 text-gray-600 cursor-pointer hidden md:flex">
+            <li>
+                <a class=" hover:underline hover:text-black" href="./index.html"> home</a>
+            </li>
+
+            <li>
+                <a class=" hover:underline hover:text-black" href="#newarrivals">new arrival</a>
+            </li>
+            <li>
+                <a class=" hover:underline hover:text-black" href="#mostwanted">most wanted</a>
+            </li>
+            <li>
+                <a class=" hover:underline hover:text-black" href="./collection.html">collection</a>
+            </li>
+            <li>
+                <a class=" hover:underline hover:text-black" href="./contact.html">contact us</a>
+            </li>
+        </ul>
+
+
+    </div>
+
+
+
+    <!-- sidenavbar -->
+    <section id="sidenav" class="bg-white  fixed top-0 z-25" style="width: 50%; height:100vh ;right:-50%;">
+
+        <div   class="text-right p-5">
+            <p  id="close-sidenav"  class="inline cursor-pointer">X</p>
+        </div>
+
+
+        <ul class="flex  flex-col items-center gap-10 p-3 text-gray-600 cursor-pointer">
+            <li>
+                <a class=" hover:underline hover:text-black" href="./index.html"> home</a>
+            </li>
+
+            <li>
+                <a class=" hover:underline hover:text-black" href="#newarrivals">new arrival</a>
+            </li>
+            <li>
+                <a class=" hover:underline hover:text-black" href="#mostwanted">most wanted</a>
+            </li>
+            <li>
+                <a class=" hover:underline hover:text-black" href="./collection.html">collection</a>
+            </li>
+            <li>
+                <a class=" hover:underline hover:text-black" href="./contact.html">contact us</a>
+            </li>
+        </ul>
+
+    </section>
+
+
+
+
+
+
+    <!-- wallpaper background -->
+
+    <div class="relative p-10">
+        <img src="./wallpaper.png" alt="Wallpaper" class="w-full h-auto">
+        <!-- <img src="./Untitled design (9).png" alt="wallpaper" class="w-full h-auto" >
+        <img src="./Untitled design (10).png" alt="wallpaper" class="w-full h-auto" >
+        <img src="./Untitled design (13).png" alt="wallpaper" class="w-full h-auto" >
+        <img src="./Untitled design (11).png" alt="wallpaper" class="w-full h-auto" > -->
+
+
+
+
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+            class="absolute left-14 top-1/2 -translate-y-1/2  text-white size-5 md:size-20 cursor-pointer ">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5" />
+        </svg>
+
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+            class="absolute right-12 top-1/2 -translate-y-1/2   text-white size-5 md:size-20 cursor-pointer">
+            <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+        </svg>
+
+        <div class="absolute left-1 right-8 top-1/2 -translate-y-1/2 text-white size-5 md:size-20 flex flex-col items-center"
+            style="width: 100%;">
+            <h1 class=" text-xs text-white font-bold md:text-7xl">Level up your style with our</h1>
+            <p class="text-xs md:text-3xl mb-1 md:mt-5">Summer Collections</p>
+            <button
+                class="text-xs md:text-3xl bg-white text-black rounded-full md:mt-5  hover:bg-black hover:text-white">shop
+                now</button>
+        </div>
+    </div>
+    <!-- brand selecction -->
+    <section class="p-10">
+        <h1 class="text-2xl  md:text-5xl font-bold mb-6 text-center md:text-left  flex items-center justify-center">
+            Brands</h1>
+        <div class="grid grid-cols-2 gap-6 items-center justify-items-center w-full md:grid-cols-6">
+            <div class="w-20 h-20 flex flex-col items-center justify-center">
+                <img src="./adidas.png" alt="Adidas" class="max-w-full max-h-full object-contain">
+                <span>adidas</span>
+            </div>
+
+            <div class="w-20 h-20 flex flex-col items-center justify-center">
+                <img src="./behance.png" alt="Behance" class="max-w-full max-h-full object-contain">
+                <span>behance</span>
+            </div>
+            <div class="w-20 h-20 flex flex-col items-center justify-center">
+                <img src="./h&m.png" alt="H&M" class="max-w-full max-h-full object-contain">
+                <span>H&M</span>
+            </div>
+            <div class="w-20 h-20 flex flex-col items-center justify-center">
+                <img src="./gucci.png" alt="H&M" class="max-w-full max-h-full object-contain">
+                <span>GUCCI</span>
+            </div>
+            <div class="w-20 h-20 flex flex-col items-center justify-center">
+                <img src="./nike.svg" alt="H&M" class="max-w-full max-h-full object-contain">
+                <span>nike</span>
+            </div>
+            <div class="w-20 h-20 flex flex-col items-center justify-center">
+                <img src="./polo.jpg" alt="H&M" class="max-w-full max-h-full object-contain">
+                <span>polo</span>
+            </div>
+
+
+
+
+        </div>
+    </section>
+    <!-- condition -->
+
+    <div class="flex justify-between gap-10 md:flex">
+        <div class="font-bold md:text-3xl ">
+            <h1>We Provide Best Customer Experiences</h1>
+        </div>
+        <div class="md:text-xl">
+            <p>|| We ensure that our customer have the best shopping experience</p>
+        </div>
+    </div>
+    <!-- new arrivals -->
+
+    <h1 class="text-2xl  md:text-5xl font-bold mb-6 text-center md:text-left  flex items-center justify-center mt-10">
+        new arrivals
+    </h1>
+
+    <div class="flex justify-around p-5" id="newarrivals">
+
+        <div class=" m-2  rounded-sm overflow-hidden hover:shadow-2xl hover:-translate-y-2 ">
+            <img src="./Untitled design (1).png" alt="">
+        </div>
+        <div class="m-2 rounded-sm overflow-hidden hover:shadow-2xl hover:-translate-y-2">
+            <img src="./Untitled design (2).png" alt="">
+        </div>
+        <div class="m-2 rounded-sm  overflow-hidden hover:shadow-2xl hover:-translate-y-2 ">
+            <img src="./Untitled design (3).png" alt="">
+        </div>
+        <div class="m-2 rounded-sm  overflow-hidden  hover:shadow-2xl hover:-translate-y-2  ">
+            <img src="./Untitled design (18).png" alt="">
+        </div>
+    </div>
+
+    <!-- most wanted -->
+
+    <h1 class="text-2xl  md:text-5xl font-bold mb-6 text-center md:text-left  flex items-center justify-center mt-10">
+        most wanted
+    </h1>
+    <div class="flex gap-5 justify-around p-5 flex-wrap" id="mostwanted">
+
+
+        <div class="relative w-max mt-8 rounded-2xl overflow-hidden group">
+
+            <img src="./dress1.png" alt="Dress 1" class="block w-full h-auto" />
+
+
+            <div class="absolute inset-0 flex items-center justify-center">
+
+
+                <button
+                    class="bg-black text-white hover:text-black hover:bg-white  p-3 px-5 rounded-lg font-semibold transition shadow-lg">
+                    shop now
+                </button>
+            </div>
+        </div>
+
+        <div class="relative w-max mt-8 rounded-2xl overflow-hidden group">
+
+            <img src="./dress2.png" alt="Dress 1" class="block w-full h-auto" />
+
+
+            <div class="absolute inset-0 flex items-center justify-center">
+
+
+                <button
+                    class="bg-black text-white   hover:text-black hover:bg-white p-3 px-5 rounded-lg font-semibold transition shadow-lg">
+                    shop now
+                </button>
+            </div>
+        </div>
+
+        <div class="relative w-max mt-8 rounded-2xl overflow-hidden group">
+
+            <img src="./dress3.png" alt="Dress 1" class="block w-full h-auto" />
+
+
+            <div class="absolute inset-0 flex items-center justify-center">
+
+
+                <button
+                    class="bg-black text-white   hover:text-black hover:bg-white  p-3 px-5 rounded-lg font-semibold transition shadow-lg">
+                    shop now
+                </button>
+            </div>
+        </div>
+
+        <div class="relative w-max mt-8 rounded-2xl overflow-hidden group">
+
+            <img src="./dress 4.png" alt="Dress 1" class="block w-full h-auto" />
+
+
+            <div class="absolute inset-0 flex items-center justify-center">
+
+
+                <button
+                    class="bg-black text-white hover p-3 px-5 rounded-lg font-semibold  hover:text-black hover:bg-white transition shadow-lg">
+                    shop now
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+
+
+
+    <!-- offer box -->
+
+    <section>
+
+        <div class="flex flex-col md:flex-row items-center justify-center p-5 bg-zinc-700 ">
+            <div class="rounded-2xl overflow-hidden">
+                <img src="./offer box.png" alt="">
+            </div>
+            <div class="p-15 flex flex-col items-center justify-center">
+                <h1 class="text-2xl  md:text-5xl font-bold text-white"> limited offer</h1>
+                <p class="text-white mt-5"> 35% off on this for the first 30 customers</p>
+                <button class="bg-black text-white p-2 rounded-md hover:bg-white hover:text-black mt-5"> shop
+                    now</button>
+            </div>
+        </div>
+
+
+
+    </section>
+
+
+    <div class=" flex flex-col items-center justify-center">
+        <h1 class=" text-2xl font-bold mt-5"> Join our News Letter</h1>
+        <p class="mt-5">subscribe to our newsletter to get the latest updates and offers</p>
+
+        <input type="text" class="mt-5 p-3 px-5 rounded-lg outline-black outline-1 w-[80%]">
+        <button
+            class="mt-5  bg-gray-600 text-white hover p-3 px-5 rounded-lg font-semibold  hover:text-black hover:bg-white transition shadow-lg">
+            subcribe</button>
+
+    </div>
+
+    <!-- footer -->
+    <section>
+        <div class="bg-black text-white p-10 mt-5">
+            <h1 class="mt-5 text-lg md:text-4xl font-bold">notra</h1>
+            <p class="mt-5 ">The Standard chunk of Lorem ipsum used since the 1500s is reprodused below for those
+                interested</p>
+            <p class="mt-5">@ 2026 nostra.com</p>
+        </div>
+    </section>
+    <script src="./index.js"></script> 
+
+
+
+
+</body>
+
+</html>
